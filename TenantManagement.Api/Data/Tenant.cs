@@ -12,7 +12,7 @@
         public DateTime YearEntered { get; set; } = DateTime.UtcNow;
 
 
-        public int landlordId { get; set; }
+        public int LandlordId { get; set; }
         public Landlord Landlord { get; set; }
 
     }
