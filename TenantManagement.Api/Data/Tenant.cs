@@ -8,7 +8,6 @@
         public bool MaritalStatus { get; set; }
         public decimal Rent { get; set; }
         public int FamilySize { get; set;  }
-
         public DateTime YearEntered { get; set; } = DateTime.UtcNow;
 
 
